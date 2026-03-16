@@ -84,3 +84,30 @@ transform: scale(1.05);
 #deleteall{
 margin: 5px;
 }
+
+@media (max-width: 650px) {
+td{
+font-size: 12px;
+}
+th{
+font-size: 13px;
+}
+}
+
+@media (max-width: 570px) {
+td{
+font-size: 10px;
+}
+th{
+font-size: 11px;
+}
+}
+
+@media (max-width: 500px) {
+td{
+font-size: 8px;
+}
+th{
+font-size: 9px;
+}
+}
