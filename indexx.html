@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+<div class="all">
+
+<div class="head">
+<h2>CRUD</h2>
+<p>Product Management System</p>
+</div>
+
+<div class="input">
+<input id="title" type="text" placeholder="title">
+
+<div class="classifications">
+<input id="price"  onkeyup="getotal ()" type="text" placeholder="price">
+<input id="taxes" onkeyup="getotal ()"  type="text" placeholder="taxes">
+<input id="ads" onkeyup="getotal ()"  type="text" placeholder="ads">
+<input id="discount" onkeyup="getotal ()"  type="text" placeholder="discount">
+<small id="total"></small>
+</div>
+
+<input type="text" id="count" placeholder="count">
+<input type="text" id="category" placeholder="category">
+</div>
+
+<button id="create">create</button>
+
+<div id="deleteall"></div>
+
+<div class="output">
+<input type="text" id="search" placeholder="search" onkeyup="check(this.value)">
+
+<div class="button">
+<button id="srctit" onclick="search(this.id)" >search by title</button>
+<button id="srccat" onclick="search(this.id)">search by category</button>
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>id</th>
+<th>title</th>
+<th>price</th>
+<th>taxes</th>
+<th>ads</th>
+<th>discount</th>
+<th>total</th>
+<th>category</th>
+<th>update</th>
+<th>delete</th>
+</tr>
+</thead>
+
+<tbody id="tbody">
+<tr>
+<!-- <td>1</td>
+<td>samsung</td>
+<td>1000</td>
+<td>100</td>
+<td>100</td>
+<td>300</td>
+<td>900</td>
+<td>phones</td>
+<td><button id="upd">Update</button></td>
+<td><button id="del"> delete</button></td> -->
+</tr>
+</tbody>
+
+
+</table>
+
+</div>
+
+</div> 
+
+<script src="mainn.js"></script>
+
+</body>
+</html>
